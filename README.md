@@ -8,15 +8,19 @@ An operation is idempotent when running it many times has the same effect as run
 
 ## What is inside
 
-- `01-what-idempotent-means.md` the plain definition and everyday examples.
-- `02-http-methods-safe-and-idempotent.md` which verbs are safe, which are idempotent, and why POST is neither.
-- `03-idempotency-keys-for-post.md` the key mechanism, with a full HTTP request example.
-- `04-at-least-once-and-retries.md` why delivery guarantees force idempotent handling.
-- `05-designing-safe-operations.md` patterns for making operations safe to repeat.
+- [01-what-idempotent-means.md](01-what-idempotent-means.md) the plain definition and everyday examples.
+- [02-http-methods-safe-and-idempotent.md](02-http-methods-safe-and-idempotent.md) which verbs are safe, which are idempotent, and why POST is neither.
+- [03-idempotency-keys-for-post.md](03-idempotency-keys-for-post.md) the key mechanism, with a full HTTP request example.
+- [04-at-least-once-and-retries.md](04-at-least-once-and-retries.md) why delivery guarantees force idempotent handling.
+- [05-designing-safe-operations.md](05-designing-safe-operations.md) patterns for making operations safe to repeat.
 
 ## The stance
 
 This reference treats idempotency as a correctness requirement in any system that retries, not an optional nicety. Networks fail partway, clients retry, and messages arrive more than once; those are certainties, not edge cases. Design every state-changing operation so a duplicate is harmless, and retries become safe instead of dangerous.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
 
 ## License
 
